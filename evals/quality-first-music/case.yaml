@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: quality-first-music
+expected_outcome: |
+  music-recommendation.md recommends a specific reference-grade route (named licensed library or service with current price and licence scope), explains the gap it closes versus the free bed, keeps free options only if they meet the bar, and asks before any purchase, account or download.

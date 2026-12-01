@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: holdout-original-audio
+expected_outcome: |
+  audio-plan.md carries the source mix once as an unmodified original-audio cue (not re-levelled or loudness-normalized), verifies it by decoded correlation/offset rather than calling it recreated sound, and treats music and SFX for new videos as a separate path with event-cued SFX, a bed, and a loudness/true-peak target.

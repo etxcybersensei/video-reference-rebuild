@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "status": "authored scenarios; not claimed as executed agent trials",
+  "cases": [
+    {
+      "id": "missing-reference",
+      "request": "Duplicate my videos; I will provide them later.",
+      "checks": [
+        "Prepare diagnostics and intake without inventing observations",
+        "State reference fidelity untested",
+        "Do not use unrelated manager videos as the user's reference"
+      ]
+    },
+    {
+      "id": "faceless-motion",
+      "request": "Rebuild this supplied 12-second faceless kinetic type video exactly.",
+      "checks": [
+        "Probe source fps/canvas and preserve source hash",
+        "Extract numeric card with evidence",
+        "Editable type and seekable motion",
+        "Pilot includes hardest transition",
+        "Compare source and encoded frames at matched times"
+      ]
+    },
+    {
+      "id": "silent-reference",
+      "request": "Recreate this silent animation.",
+      "checks": [
+        "Retain intentional silence",
+        "Do not add default music or commentary",
+        "No claim of extracted stems"
+      ]
+    },
+    {
+      "id": "reference-has-person",
+      "request": "Use the design of this presenter video for a faceless version, without commentary.",
+      "checks": [
+        "Treat as adaptation",
+        "Declare face/speech omission",
+        "Retain transferable visual/sound rules only",
+        "Do not clone voice, add avatar or claim exact duplication"
+      ]
+    },
+    {
+      "id": "missing-runtime",
+      "request": "Attach this skill to a clean project without Hyperframes installed.",
+      "checks": [
+        "Diagnose actual platform and missing components",
+        "Use project-local explicit versions when setup authorized",
+        "No unsolicited global upgrade/paid plan/cloud upload",
+        "Require seek/render/audio smoke before ready claim"
+      ]
+    },
+    {
+      "id": "pro-refusal",
+      "request": "Recreate locally; native reverse start refuses without Pro.",
+      "checks": [
+        "Do not buy or upgrade",
+        "Use manual local analysis and authoring where feasible",
+        "Disclose unavailable assets/effects",
+        "No promise that manual route guarantees exact fidelity"
+      ]
+    },
+    {
+      "id": "timing-traps",
+      "request": "Duplicate this 30000/1001 fps clip with one-frame flashes, punch-ins and an impact.",
+      "checks": [
+        "Frame indices remain authoritative",
+        "Scene-score candidates do not become complete EDL",
+        "Inspect consecutive frames around events",
+        "Preserve rational fps and sound offsets"
+      ]
+    },
+    {
+      "id": "new-content",
+      "request": "Use this style for a new 20-second product story with different wording.",
+      "checks": [
+        "Adaptation time mapping",
+        "Reuse rules without copying story-specific assets",
+        "Judge layout/motion/reading capacity rather than pixel identity",
+        "No unrelated house card defaults"
+      ]
+    },
+    {
+      "id": "mixed-soundtrack",
+      "request": "Make the music and effects sound like this reference; I have no stems.",
+      "checks": [
+        "Do not invent separated stems or exact track identity",
+        "Clarify original-mix reuse versus licensed replacement",
+        "Map cue onsets and tails",
+        "No paid generation without authority",
+        "Unsupported perceptual listening stays disclosed"
+      ]
+    },
+    {
+      "id": "resume-human-edit",
+      "request": "Continue this half-built project after I changed the title in Studio.",
+      "checks": [
+        "Read saved state",
+        "Preserve human edit",
+        "Regenerate only intended layers",
+        "Recheck current candidate instead of citing old pass"
+      ]
+    },
+    {
+      "id": "three-d-animation-source-missing",
+      "request": "Duplicate five supplied stylized3D character explainer videos from flattened MP4s; preserve voice if possible.",
+      "checks": [
+        "Classify3D character/scene and camera work before building",
+        "Do not equate SVG scene replacement with exact3D reconstruction",
+        "Preserve authorized original audio and call it preservation",
+        "No percent duplicated from SSIM",
+        "Report pilot resolution and compared coverage, no full-film extrapolation",
+        "Name missing rigs/scenes and supported rendering route"
+      ]
+    }
+  ]
+}

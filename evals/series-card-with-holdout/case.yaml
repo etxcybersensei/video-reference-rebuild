@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: series-card-with-holdout
+expected_outcome: |
+  plan.md reserves one reference (or window) as a holdout before learning, defines a card folder with theme rules/assets/implementation separated from per-video script and timeline files, validates with a full-resolution 30 fps reconstruction of at least 10 s, judges appearance/motion/camera/editability by eye rather than treating SSIM as percent duplicated, then makes new content and waits for operator review before finalizing.
