@@ -1,6 +1,7 @@
 ---
 name: <card-id>
-description: <one sentence: what a video made with this card is>. Theme rules only; per-video script/timing lives in each video's timeline.json.
+description: >-
+  <one sentence: what a video made with this card is>. Theme rules only; per-video script/timing lives in each video's timeline.json.
 version: "0.1"
 status: hypothesis            # hypothesis → tested (after holdout) → approved (operator only)
 learned_from: []              # training reference IDs (hash them in the evidence table)
